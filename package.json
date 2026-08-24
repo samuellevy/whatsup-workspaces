@@ -1,8 +1,9 @@
 {
-  "name": "wxt-react-starter",
+  "name": "whatsup-workspaces",
   "description": "manifest.json description",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
+  "author": "Samuel Levy (Nokengo Soluções)",
   "type": "module",
   "scripts": {
     "dev": "wxt",
